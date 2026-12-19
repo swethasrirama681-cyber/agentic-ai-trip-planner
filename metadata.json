@@ -1,0 +1,6 @@
+{
+  "name": "Waygo",
+  "description": "Autonomous trip planner for live flights, trains, buses, hotels, maps, and places.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
